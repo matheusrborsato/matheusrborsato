@@ -18,6 +18,27 @@ I specialize in **Power BI**, focusing on creating dashboards that support decis
 
 ---
 
+### 🔗 Stellar Cyber + ServiceNow Integration
+
+* Implemented integration between **Stellar Cyber (XDR)** and **ServiceNow**
+* Automated the **incident and case creation process**, reducing manual effort and improving response time
+* Ensured real-time synchronization between security alerts and ITSM workflows
+
+---
+
+### ⚙️ ServiceNow Automation & Process Optimization
+
+* Configured **Advanced Work Assignment (AWA)** queues to automatically distribute cases
+
+* Implemented prioritization logic based on **SLA deadlines**, improving task organization and response efficiency
+
+* Developed automation to **synchronize case and incident titles** between Stellar Cyber and ServiceNow
+
+  * Ensured titles are dynamically updated as new alerts are correlated in Stellar Cyber
+  * Improved data consistency and incident traceability across platforms
+
+---
+
 ### 📊 Vulnerability Management (Tenable + Power Automate)
 
 * Built a dashboard to track **client vulnerabilities**
@@ -48,7 +69,6 @@ I specialize in **Power BI**, focusing on creating dashboards that support decis
   * Incident response performance
   * Monthly service analysis
 
----
 
 ## 🛠️ Tools & Technologies
 
